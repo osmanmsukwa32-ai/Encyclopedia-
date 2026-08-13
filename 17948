@@ -1,0 +1,202 @@
+<! DOCTYPE html >
+<html>
+  <head >
+    <title>Universal Global Encyclopedia </title>
+
+    <style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+
+        font-family: Arial, Helvticatica, sans-serif;
+     } 
+
+        body{
+          background: #f5f5f5;
+          color: #333
+        }
+
+      /*Navigation*/
+      body{
+       background:#003366;
+       color:white;
+       display: flex;
+       justify-content: space-between;
+       align-items:center ;
+       padding:15pxpx 40px;
+        
+      }
+
+      nav h1{
+        color: gold;
+        
+      }
+
+      nav ul{
+        display: flex;
+        list-style: none;
+      }
+
+      nav ul li{
+        margin-left: 20px;
+      }
+
+      nav a{
+        color: white;
+        text-decoration: none;
+      }
+
+      /*Hero*/
+
+      .hero{
+        background:linear-gradient(rgba0. 0.0.6), rgba(0. 0.0.6)) 
+
+        urlhttps://images . Unsplash. Com/
+        Photo-151 );
+        background-size:cover;
+        background-position: center;
+        hight:500px;
+        display:flex;
+        flex-direction:column;
+        justify-content:centercenter ;
+        align-items:center;
+        color:white;
+        text-align: center;
+      }
+
+       . hero h2{
+         font-size: 50px;
+         margin-bottom: 2ppx;
+       }
+
+      .hero p{
+        fontfont-size :22px;
+        margin-bottom:30px;
+      }
+      . Search{
+        width: 60%;
+        max-width: 700%;
+        display:flex;
+      }
+      
+    
+      
+    </style>
+  </head>
+  <body >
+    
+    <nav>
+      <h1>UGE</h1>
+
+      <ul>
+
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Categories </a</li>
+        <li><a href ="#">Article </a></li>
+        <li><a href ="#">Gallery </a></li>
+        <li><a href ="#">About </a></li>
+        <li><a href ="#">Contact </a></li>¬
+      </ul>
+    </nav>
+
+    <section class="hero ">
+      <h2>Universal Global Encyclopedia </h2>
+      <p>Explorer Knowledge  From Around the world </p>
+      <div class="search ">
+    [    <input type ="text" placeholder 
+           ="Search  article...">
+        <button>Search </button>
+      </div>¬
+      
+    </section>
+
+    <section class="categories ">
+      <h2>Popular Categories </h2>
+      <div class="grid">
+
+        <div class="card">
+          <h3>Science </h3>
+          <p>Physics, Chemistry, Biology </p>
+      </div>
+        
+      <div class="card">
+        <h3>Technology </h3>
+        <p>Computer, AI, Robotics </p>
+      </div>
+
+      <div class="card">
+        <h3>Mathematics </h3>
+        <p>Algebra, Geometry, Calculus </p>
+      </div>
+
+      <div class="card">
+        <h3>History </h3>
+        <p>Ancient and Modern History </p>
+      </div>
+
+      <div class="card">
+        <h3>Business </h3>
+        <p>Finance and Entrepreneurship </p>
+      </div>
+
+        <div class="card">
+          <h3>Programming </h3>
+          <p>Python,Javascript, Java, C++</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="article">
+      <h2>Featured article</h2>
+
+    <dive class="article ">
+      <h3>Solar system </h3>
+      <p>Learn about the Sun, planets, moon
+      and other objects in our Solar system.    </p>
+    </dive>
+
+  <dive class="article ">
+    <h3>Artificial Intelligence </h3>
+    <p>Discover  how AI is tansforming 
+      ededucation, business and Healthcare. 
+     </p>
+  </dive>
+
+ <div class ="article">
+   <h3>African History </h3>
+   <p>Explorer civilization, kingdom, 
+   Culture and historical events across
+   Africa. </p>
+ </div>
+    </section>
+
+    <footer>
+
+      <h2>Universal Global Encyclopedia </h2>
+      <p>knowledge for Everyone.Learn.
+      Discover. Explorer</p>
+      <p>©2026  Universal Global Encyclopedia </p>
+    </footer>
+
+    <script>
+
+      const
+        button=document. queryselectoselector ("button");
+
+      button. OnClick=fufunction (){
+
+        let 
+       text=document. querquery selectoselector ("input ")value 
+if(text ===""){
+ alert ("please enter search term ");
+else{
+  alert("searching for :+text ")
+}
+        
+}
+      }
+    </script>
+  </body>
+</html>
